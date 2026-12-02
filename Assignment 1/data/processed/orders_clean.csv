@@ -8,7 +8,7 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1007,C036,C036,Karachi,Home,3,2950,2026-04-21,completed,call before delivery,8,,
 1008,C043,C043,Karachi,Home,1,3800,2026-06-19,completed,,9,,
 1009,C014,C014,Islamabad,Home,3,1250,2026-03-16,completed,call before delivery,10,,
-1010,C013,C013,KHI,Grocery,1,300,2026-06-22,completed,,11,,city_abbreviation_needs_confirmation
+1010,C013,C013,KHI,Grocery,1,300,2026-06-22,completed,,11,,city_needs_confirmation
 1011,C029,C029,Lahore,Fashion,2,1800,2026-04-10,completed,call before delivery,12,,
 1012,C002,C002,Karachi,Fashion,4,850,,completed,call before delivery,13,,order_date_missing_or_invalid
 1013,C005,C005,Karachi,Grocery,2,1050,2026-06-04,completed,fragile,14,,
@@ -18,7 +18,7 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1017,C044,C044,Karachi,Home,1,2300,2026-04-22,completed,,18,,
 1018,C032,C032,Karachi,Fashion,2,1800,2026-05-25,completed,,19,,
 1019,C036,C036,Islamabad,Home,1,3600,2026-06-12,completed,,20,,
-1020,C054,C054,KHI,Electronics,1,3150,2026-06-18,completed,,21,,city_abbreviation_needs_confirmation
+1020,C054,C054,KHI,Electronics,1,3150,2026-06-18,completed,,21,,city_needs_confirmation
 1021,C027,C027,Lahore,Electronics,1,4650,2026-04-20,completed,,22,,
 1022,C010,C010,Karachi,Home,3,3850,2026-03-07,completed,,23,,
 1023,C002,C002,Lahore,Grocery,1,,2026-04-16,completed,,24,,unit_price_missing_or_invalid
@@ -38,7 +38,7 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1037,C005,C005,Karachi,Home,2,2850,2026-03-26,completed,,38,,
 1038,C043,C043,Karachi,Fashion,2,900,2026-06-20,completed,,39,,
 1039,C033,C033,Islamabad,Grocery,2,100,2026-05-27,completed,gift wrap,40,,
-1040,C057,C057,Karachi,Grocery,2,200,,,,41,,short_row;order_date_missing_or_invalid;status_missing
+1040,C057,C057,Karachi,Grocery,2,200,,,,41,,short_row;order_date_missing_or_invalid;status_missing_or_invalid
 1041,C003,C003,Lahore,Grocery,1,500,2026-05-30,completed,,42,,
 1042,C052,C052,Islamabad,Grocery,1,700,2026-04-19,completed,,43,,
 1043,C041,C041,Karachi,Home,3,1300,2026-03-05,completed,call before delivery,44,,
@@ -68,25 +68,25 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1067,C021,C021,Karachi,Electronics,4,5300,2026-03-28,completed,fragile,68,,
 1068,C039,C039,Karachi,Fashion,2,2600,2026-05-20,completed,,69,,
 1069,C032,C032,Karachi,Fashion,2,1100,2026-06-19,completed,gift wrap,70,,
-1070,C044,C044,KHI,Fashion,1,1250,2026-05-27,completed,,71,,city_abbreviation_needs_confirmation
+1070,C044,C044,KHI,Fashion,1,1250,2026-05-27,completed,,71,,city_needs_confirmation
 1071,C014,C014,Karachi,Grocery,2,1200,2026-06-10,completed,,72,,
 1072,C012,C012,Lahore,Fashion,2,1400,2026-05-17,completed,,73,,
 1073,C012,C012,Islamabad,Home,2,3400,2026-03-27,completed,,74,,
 1074,C050,C050,Karachi,Fashion,2,2950,2026-06-07,completed,,75,,
 1075,C026,C026,Karachi,Home,2,1900,2026-04-15,completed,,76,,
 1076,C059,C059,Karachi,Electronics,2,2800,2026-05-25,completed,,77,,
-1077,C060,C060,KHI,Home,2,,2026-06-23,completed,fragile,78,,unit_price_missing_or_invalid;city_abbreviation_needs_confirmation
+1077,C060,C060,KHI,Home,2,,2026-06-23,completed,fragile,78,,unit_price_missing_or_invalid;city_needs_confirmation
 1078,C016,C016,Islamabad,Home,3,3500,2026-05-18,completed,gift wrap,79,,
 1079,C042,C042,Lahore,Home,1,2400,2026-03-24,completed,,80,,
 1080,C032,C032,Karachi,Home,2,2450,2026-03-06,completed,gift wrap,81,,
-1081,C051,C051,KHI,Electronics,4,6800,2026-05-15,completed,gift wrap,82,,city_abbreviation_needs_confirmation
+1081,C051,C051,KHI,Electronics,4,6800,2026-05-15,completed,gift wrap,82,,city_needs_confirmation
 1082,C047,C047,Lahore,Home,1,1800,2026-04-18,completed,,83,,
 1083,C001,C001,Karachi,Electronics,4,6250,2026-05-13,completed,gift wrap,84,,
 1084,C015,C015,Karachi,Grocery,4,1250,2026-05-10,completed,call before delivery,85,,
 1085,C024,C024,Lahore,Electronics,4,4150,2026-05-03,completed,,86,,
 1086,C025,C025,Karachi,Fashion,2,2600,2026-04-27,completed,,87,,
 1087,C024,C024,Karachi,Electronics,3,5700,2026-06-02,completed,gift wrap,88,,
-1088,C039,C039,KHI,Home,,2900,2026-06-22,completed,,89,,quantity_missing_or_invalid;city_abbreviation_needs_confirmation
+1088,C039,C039,KHI,Home,,2900,2026-06-22,completed,,89,,quantity_missing_or_invalid;city_needs_confirmation
 1089,C041,C041,Karachi,Home,1,1700,2026-06-05,completed,,90,,
 1090,C042,C042,Islamabad,Fashion,1,2200,2026-03-27,completed,,91,,
 1091,C014,C014,Islamabad,Grocery,1,1150,2026-06-24,completed,,92,,
@@ -107,16 +107,16 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1106,C050,C050,Karachi,Grocery,4,1000,2026-05-01,completed,,107,,
 1107,C050,C050,Islamabad,Electronics,1,8500,2026-06-01,completed,,108,,
 1108,C019,C019,Karachi,Home,1,3150,2026-05-24,completed,call before delivery,109,,
-1109,C059,C059,KHI,Grocery,4,550,2026-03-07,completed,,110,,city_abbreviation_needs_confirmation
-1110,C032,C032,KHI,Electronics,1,4250,2026-06-05,completed,,111,,city_abbreviation_needs_confirmation
+1109,C059,C059,KHI,Grocery,4,550,2026-03-07,completed,,110,,city_needs_confirmation
+1110,C032,C032,KHI,Electronics,1,4250,2026-06-05,completed,,111,,city_needs_confirmation
 1111,C025,C025,Karachi,Fashion,1,1450,2026-05-24,completed,gift wrap,112,,
 1112,C024,C024,Islamabad,Electronics,3,7900,2026-05-05,completed,,113,,
-1113,C036,C036,KHI,Home,1,2050,2026-03-06,completed,call before delivery,114,,city_abbreviation_needs_confirmation
+1113,C036,C036,KHI,Home,1,2050,2026-03-06,completed,call before delivery,114,,city_needs_confirmation
 1114,C028,C028,Lahore,Fashion,1,3050,2026-06-25,completed,,115,,
 1115,C011,C011,Lahore,Home,1,2150,2026-03-28,completed,,116,,
 1116,C043,C043,Karachi,Electronics,4,5450,2026-06-17,completed,gift wrap,117,,
 1117,C034,C034,Karachi,Fashion,4,1800,2026-03-25,completed,,118,,
-1118,C031,C031,KHI,Fashion,1,1650,2026-04-17,completed,,119,,city_abbreviation_needs_confirmation
+1118,C031,C031,KHI,Fashion,1,1650,2026-04-17,completed,,119,,city_needs_confirmation
 1119,C057,C057,Lahore,Electronics,1,5600,2026-06-01,completed,,120,,
 1120,C053,C053,Karachi,Grocery,4,350,2026-06-01,completed,,121,,
 1121,C059,C059,Karachi,Fashion,1,1250,2026-06-10,completed,,122,unexpected,extra_fields
@@ -124,7 +124,7 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1123,C011,C011,Karachi,Home,3,3550,2026-04-18,completed,,124,,
 1124,C004,C004,Karachi,Grocery,1,1200,2026-03-01,completed,,125,,
 1125,C008,C008,Lahore,Grocery,4,850,2026-03-07,completed,,126,,
-1126,C012,C012,KHI,Electronics,2,6250,2026-05-23,completed,gift wrap,127,,city_abbreviation_needs_confirmation
+1126,C012,C012,KHI,Electronics,2,6250,2026-05-23,completed,gift wrap,127,,city_needs_confirmation
 1127,C050,C050,Karachi,Grocery,2,1250,2026-05-10,completed,,128,,
 1128,C001,C001,Lahore,Fashion,3,1900,2026-06-15,completed,,129,,
 1129,C057,C057,Karachi,Fashion,3,1400,2026-06-17,completed,,130,,
@@ -132,13 +132,13 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1131,C051,C051,Karachi,Fashion,4,1100,2026-03-01,completed,,132,,
 1132,C051,C051,Karachi,Home,1,2150,2026-05-04,completed,,133,,
 1133,C012,C012,Lahore,Electronics,1,5450,2026-06-17,completed,,134,,
-1134,C039,C039,KHI,Home,4,2050,2026-03-13,completed,,135,,city_abbreviation_needs_confirmation
+1134,C039,C039,KHI,Home,4,2050,2026-03-13,completed,,135,,city_needs_confirmation
 1135,C017,C017,Lahore,Grocery,1,400,2026-06-02,completed,,136,,
 1136,C048,C048,Lahore,Fashion,3,700,2026-04-01,completed,,137,,
 1137,C020,C020,Karachi,Home,4,3550,2026-06-07,completed,,138,,
 1138,C030,C030,Karachi,Grocery,3,1200,2026-06-28,completed,,139,,
 1139,C004,C004,Karachi,Grocery,2,850,2026-03-11,completed,call before delivery,140,,
-1140,C040,C040,KHI,Electronics,4,,2026-06-01,completed,,141,,unit_price_missing_or_invalid;city_abbreviation_needs_confirmation
+1140,C040,C040,KHI,Electronics,4,,2026-06-01,completed,,141,,unit_price_missing_or_invalid;city_needs_confirmation
 1141,C047,C047,Lahore,Home,3,800,2026-05-20,completed,,142,,
 1142,C037,C037,Lahore,Electronics,2,7150,2026-05-17,completed,,143,,
 1143,C048,C048,Karachi,Grocery,1,350,2026-05-12,completed,,144,,
@@ -150,7 +150,7 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1149,C035,C035,Karachi,Grocery,2,1300,2026-03-30,completed,,150,,
 1150,C035,C035,Karachi,Home,2,1850,,completed,,151,,order_date_missing_or_invalid
 1151,C028,C028,Islamabad,Grocery,2,950,2026-04-04,completed,,152,,
-1152,C006,C006,KHI,Fashion,4,2500,2026-05-22,completed,,153,,city_abbreviation_needs_confirmation
+1152,C006,C006,KHI,Fashion,4,2500,2026-05-22,completed,,153,,city_needs_confirmation
 1153,C014,C014,Islamabad,Electronics,2,4650,2026-05-29,completed,,154,,
 1154,C041,C041,Karachi,Home,2,3450,2026-05-27,completed,,155,,
 1155,C028,C028,Lahore,Home,1,850,2026-05-31,completed,,156,,
@@ -167,7 +167,7 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1166,C036,C036,Karachi,Fashion,2,3100,2026-06-02,completed,call before delivery,167,,
 1167,C052,C052,Karachi,Electronics,3,7600,2026-03-07,completed,fragile,168,,
 1168,C023,C023,Karachi,Home,2,3950,2026-03-12,completed,,169,,
-1169,C026,C026,KHI,Grocery,2,1100,2026-04-27,completed,call before delivery,170,,city_abbreviation_needs_confirmation
+1169,C026,C026,KHI,Grocery,2,1100,2026-04-27,completed,call before delivery,170,,city_needs_confirmation
 1170,C027,C027,Karachi,Electronics,1,3150,2026-06-07,completed,,171,,
 1171,C017,C017,Karachi,Grocery,1,1000,,completed,,172,,order_date_missing_or_invalid
 1172,C025,C025,Lahore,Grocery,1,1350,2026-03-25,completed,,173,,
@@ -194,7 +194,7 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1193,C001,C001,Karachi,Home,2,850,2026-05-01,completed,,194,,
 1194,C012,C012,Islamabad,Home,1,1050,2026-03-18,completed,,195,,
 1195,C013,C013,Karachi,Home,1,3850,2026-04-10,completed,,196,,
-1196,C042,C042,KHI,Home,1,2600,2026-04-23,completed,,197,,city_abbreviation_needs_confirmation
+1196,C042,C042,KHI,Home,1,2600,2026-04-23,completed,,197,,city_needs_confirmation
 1197,C025,C025,Lahore,Fashion,1,1250,2026-06-20,completed,,198,,
 1198,C057,C057,Karachi,Electronics,4,5900,2026-04-01,completed,fragile,199,,
 1199,C015,C015,Karachi,Grocery,3,1050,2026-04-10,completed,,200,,
